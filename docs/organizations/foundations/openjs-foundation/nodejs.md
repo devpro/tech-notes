@@ -31,4 +31,11 @@ nvm use 24
 
 ### Windows
 
-Install from the **Windows Installer (.msi)**.
+[Install Node.js on Windows](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows)
+
+[nvm-windows/nvm](https://github.com/nvm-windows/nvm)
+
+```dos
+winget install nvm-windows
+nvm install lts
+```
