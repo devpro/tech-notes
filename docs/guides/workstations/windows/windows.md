@@ -119,7 +119,12 @@ Download in a directory added to the PATH environment variable:
 
 5. GitKraken
 6. [Node.js](../../../organizations/foundations/openjs-foundation/nodejs.md)
-7. .NET SDK
+7. [.NET SDK](https://learn.microsoft.com/en-us/dotnet/core/install/windows#net-installer)
+
+   ```dos
+   winget install Microsoft.DotNet.SDK.10
+   ```
+   
 8. JetBrains Toolbox
     - [Rider](../../../organizations/companies/jetbrains/rider.md)
 
@@ -133,14 +138,14 @@ Download in a directory added to the PATH environment variable:
     winget install -e --id JetBrains.WebStorm
     ```
 
-9. [MongoDB Compass](../../../organizations/companies/mongodb/compass.md)
-10. PowerShell
+10. [MongoDB Compass](../../../organizations/companies/mongodb/compass.md)
+11. PowerShell
 
     ```dos
     winget install -e --id Microsoft.PowerShell
     ```
 
-11. [Claude Code](../../../organizations/companies/anthropic/claude-code.md)
+12. [Claude Code](../../../organizations/companies/anthropic/claude-code.md)
 
     ```dos
     winget install -e --id Anthropic.ClaudeCode
