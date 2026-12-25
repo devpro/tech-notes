@@ -19,12 +19,11 @@ concurrency:
 jobs:
   markup-lint:
     name: Markup
-    uses: devpro/github-workflow-parts/.github/workflows/reusable-markup-lint.yml@3383097f9def1240f0da277934cd3b8af5e88a9b
+    uses: devpro/github-workflow-parts/.github/workflows/reusable-markup-lint.yml@1aff051c0cb2a678cd2e05146f1cf38aca084f5d
 
   code-quality:
     name: Code / Quality
-    uses: devpro/github-workflow-parts/.github/workflows/reusable-pages-deployment.yml@3383097f9def1240f0da277934cd3b8af5e88a9b
+    uses: devpro/github-workflow-parts/.github/workflows/reusable-pages-deployment.yml@1aff051c0cb2a678cd2e05146f1cf38aca084f5d
     with:
       deploy: false
       site-path: build
-      workflow-parts-version: 3383097f9def1240f0da277934cd3b8af5e88a9b
