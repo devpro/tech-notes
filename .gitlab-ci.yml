@@ -9,4 +9,4 @@ stages:
 
 include:
   # pins a commit, as a tag can move
-  - component: $CI_SERVER_FQDN/devpro-labs/compliance/gitlab-components/markup-lint@a9eb6cf930047096d073c54149516b0e6ff4c551
+  - component: $CI_SERVER_FQDN/devpro-labs/compliance/gitlab-components/markup-lint@069083231e893354f29ab16313df12f5d16fc32b

@@ -47,7 +47,7 @@ Enable:
    ```batch
    winget install -e --id 7zip.7zip
    ```
-  
+
 3. 1Password, or KeePass (with [KeeTheme](https://github.com/xatupal/KeeTheme)), or another password manager
 
    ```batch
@@ -124,7 +124,7 @@ Download in a directory added to the PATH environment variable:
    ```dos
    winget install Microsoft.DotNet.SDK.10
    ```
-   
+
 8. JetBrains Toolbox
     - [Rider](../../../organizations/companies/jetbrains/rider.md)
 
@@ -138,14 +138,14 @@ Download in a directory added to the PATH environment variable:
     winget install -e --id JetBrains.WebStorm
     ```
 
-10. [MongoDB Compass](../../../organizations/companies/mongodb/compass.md)
-11. PowerShell
+9. [MongoDB Compass](../../../organizations/companies/mongodb/compass.md)
+10. PowerShell
 
     ```dos
     winget install -e --id Microsoft.PowerShell
     ```
 
-12. [Claude Code](../../../organizations/companies/anthropic/claude-code.md)
+11. [Claude Code](../../../organizations/companies/anthropic/claude-code.md)
 
     ```dos
     winget install -e --id Anthropic.ClaudeCode
